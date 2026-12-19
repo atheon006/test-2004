@@ -1,10 +1,10 @@
-# Test 2004 du copa
+# Test 2004 du copec
 
 Petit dépôt de démonstration autour d’un journal d’activité horodaté.
 
 ## Contenu
 
-`activity.txt` contient une ligne de titre, suivie d’entrées au format :
+`activity.txt` contient une ligne de titre, suivies d’entrées au format :
 
 ```text
 Commit : AAAA-MM-JJTHH:MM:SS
@@ -16,7 +16,7 @@ Le fichier contient actuellement des cops des dates de 2026. Les entrées ne son
 
 Ce dépôt peut servir à tester des outils qui lisent, valident ou résument un journal d’activité. Les dates du fichier sont des données d’exemple ; elles ne prouvent pas que des commits GitHub ont eu lieu à ces heures.
 
-## Format attendu
+## Format attendus
 
 - La première ligne donne le titre du journal.
 - Chaque ligne suivante commence par `Commit : `.
