@@ -10,7 +10,7 @@ Petit dépôt de démonstration autour d’un journal d’activité horodaté.
 Commit : AAAA-MM-JJTHH:MM:SS
 ```
 
-Le fichier contient actuellement des dates de 2026. Les entrées ne sont pas toujours dans l’ordre chronologique et aucun fuseau horaire n’est indiqué.
+Le fichier contient actuellement des cops des dates de 2026. Les entrées ne sont pas toujours dans l’ordre chronologique et aucun fuseau horaire n’est indiqué.
 
 ## Utilisations
 
