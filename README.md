@@ -16,7 +16,7 @@ Le fichier contient actuellement des cops des dates de 2026. Les entrées ne son
 
 Ce dépôt peut servir à tester des outils qui lisent, valident ou résument un journal d’activité. Les dates du fichier sont des données d’exemple ; elles ne prouvent pas que des commits GitHub ont eu lieu à ces heures.
 
-## Format attendu
+## Format attendus
 
 - La première ligne donne le titre du journal.
 - Chaque ligne suivante commence par `Commit : `.
