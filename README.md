@@ -1,4 +1,4 @@
-# Test 2004 du copa
+# Test 2004 du cop
 
 Petit dépôt de démonstration autour d’un journal d’activité horodaté.
 
