@@ -4,7 +4,7 @@ Petit dépôt de démonstration autour d’un journal d’activité horodaté.
 
 ## Contenu
 
-`activity.txt` contient une ligne de titre, suivie d’entrées au format :
+`activity.txt` contient une ligne de titre, suivies d’entrées au format :
 
 ```text
 Commit : AAAA-MM-JJTHH:MM:SS
