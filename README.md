@@ -1,4 +1,4 @@
-# Test 2004 du cop
+# Test 2004 du copec
 
 Petit dépôt de démonstration autour d’un journal d’activité horodaté.
 
